@@ -1,0 +1,7 @@
+{
+  "name": "Fuji Swap AI",
+  "description": "Snap a photo of yourself and magically swap into a beautiful scene at a Torii gate with Mount Fuji in the background.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
